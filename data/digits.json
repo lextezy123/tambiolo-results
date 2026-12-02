@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-01T21:57:44Z",
+ "updated": "2026-12-02T18:11:01Z",
  "draws": [
+  {"game": "2D", "date": "2026-12-02", "time": "9PM", "numbers": [19, 10], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-02", "time": "9PM", "numbers": [3, 3, 7], "prize": 4500.0},
+  {"game": "4D", "date": "2026-12-02", "time": "9PM", "numbers": [1, 7, 1, 4], "prize": 10741.0},
+  {"game": "2D", "date": "2026-12-02", "time": "5PM", "numbers": [1, 17], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-02", "time": "5PM", "numbers": [0, 8, 5], "prize": 4500.0},
+  {"game": "2D", "date": "2026-12-02", "time": "2PM", "numbers": [20, 30], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-02", "time": "2PM", "numbers": [3, 6, 0], "prize": 4500.0},
   {"game": "2D", "date": "2026-12-01", "time": "9PM", "numbers": [22, 5], "prize": 4000.0},
   {"game": "3D", "date": "2026-12-01", "time": "9PM", "numbers": [8, 8, 5], "prize": 4500.0},
   {"game": "6D", "date": "2026-12-01", "time": "9PM", "numbers": [8, 6, 6, 2, 8, 2], "prize": 2349335.0},
@@ -799,13 +806,6 @@
   {"game": "2D", "date": "2026-08-05", "time": "5PM", "numbers": [13, 18], "prize": 4000.0},
   {"game": "3D", "date": "2026-08-05", "time": "5PM", "numbers": [5, 6, 2], "prize": 4500.0},
   {"game": "2D", "date": "2026-08-05", "time": "2PM", "numbers": [20, 23], "prize": 4000.0},
-  {"game": "3D", "date": "2026-08-05", "time": "2PM", "numbers": [8, 0, 6], "prize": 4500.0},
-  {"game": "2D", "date": "2026-08-04", "time": "9PM", "numbers": [19, 17], "prize": 4000.0},
-  {"game": "3D", "date": "2026-08-04", "time": "9PM", "numbers": [3, 8, 2], "prize": 4500.0},
-  {"game": "6D", "date": "2026-08-04", "time": "9PM", "numbers": [0, 5, 0, 4, 9, 7], "prize": 3951163.92},
-  {"game": "2D", "date": "2026-08-04", "time": "5PM", "numbers": [10, 28], "prize": 4000.0},
-  {"game": "3D", "date": "2026-08-04", "time": "5PM", "numbers": [2, 4, 6], "prize": 4500.0},
-  {"game": "2D", "date": "2026-08-04", "time": "2PM", "numbers": [7, 2], "prize": 4000.0},
-  {"game": "3D", "date": "2026-08-04", "time": "2PM", "numbers": [3, 9, 5], "prize": 4500.0}
+  {"game": "3D", "date": "2026-08-05", "time": "2PM", "numbers": [8, 0, 6], "prize": 4500.0}
  ]
 }
