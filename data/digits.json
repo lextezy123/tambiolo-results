@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-24T17:20:57Z",
+ "updated": "2026-12-25T14:44:41Z",
  "draws": [
+  {"game": "2D", "date": "2026-12-25", "time": "9PM", "numbers": [22, 28], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-25", "time": "9PM", "numbers": [0, 3, 8], "prize": 4500.0},
+  {"game": "2D", "date": "2026-12-25", "time": "5PM", "numbers": [14, 18], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-25", "time": "5PM", "numbers": [4, 4, 6], "prize": 4500.0},
+  {"game": "2D", "date": "2026-12-25", "time": "2PM", "numbers": [22, 30], "prize": 4000.0},
+  {"game": "3D", "date": "2026-12-25", "time": "2PM", "numbers": [4, 8, 2], "prize": 4500.0},
   {"game": "2D", "date": "2026-12-24", "time": "9PM", "numbers": [7, 27], "prize": 4000.0},
   {"game": "3D", "date": "2026-12-24", "time": "9PM", "numbers": [9, 9, 7], "prize": 4500.0},
   {"game": "6D", "date": "2026-12-24", "time": "9PM", "numbers": [2, 6, 9, 0, 1, 4], "prize": 1490593.32},
